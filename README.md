@@ -1,4 +1,4 @@
-Hi, I'm Didi Ez 
+Hi, I'm Didi 
 
 IT Programming Student | Aspiring Cloud Security Engineer
 
