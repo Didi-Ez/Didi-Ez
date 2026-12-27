@@ -64,7 +64,7 @@ Each project will include technical documentation, implementation details, archi
 Nova Scotia Community College (NSCC)
 
 - Medical Laboratory Technology — Completed
-- IT Programming Certificate — Currently studying
+- IT Programming — Currently studying
 
 📌 Current Focus
 
